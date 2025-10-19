@@ -17,7 +17,6 @@ const forwarded = useForwardProps(props)
       <Select.ScrollUpButton />
 
       <Select.Viewport
-        class="w-full"
       >
         <slot />
       </Select.Viewport>
